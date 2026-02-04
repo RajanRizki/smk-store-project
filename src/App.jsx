@@ -11,7 +11,7 @@ function App() {
   const [loading, setLoading] = useState(true);
 
   // Endpoint MockAPI Siswa
-  const API_URL = "https://6982bb239c3efeb892a31ff6.mockapi.io/:endpoint";
+  const API_URL = "https://6982bb239c3efeb892a31ff6.mockapi.io/product";
 
   useEffect(() => {
     fetch(API_URL)

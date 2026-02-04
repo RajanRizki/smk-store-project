@@ -17,5 +17,3 @@ function Header({ cartCount, onOpenCart }) {
 
 
 export default Header;
-
-
